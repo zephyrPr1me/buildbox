@@ -1,0 +1,57 @@
+{
+  "slug": "mini-http-python",
+  "title": "Build Your Own HTTP/1.1 Server",
+  "language": "python",
+  "build_cmd": "",
+  "run_cmd": "python3 main.py",
+  "stages": [
+    {
+      "number": 1,
+      "id": "bind-port",
+      "title": "Bind to a port and accept a TCP connection",
+      "spec_file": "stages/01.md",
+      "test_file": "verifier/test_01.py",
+      "timeout_sec": 10
+    },
+    {
+      "number": 2,
+      "id": "http-response",
+      "title": "Read a request head and send a valid HTTP/1.1 response",
+      "spec_file": "stages/02.md",
+      "test_file": "verifier/test_02.py",
+      "timeout_sec": 10
+    },
+    {
+      "number": 3,
+      "id": "routing",
+      "title": "Route GET /, GET /echo/<text>, 404, and 405",
+      "spec_file": "stages/03.md",
+      "test_file": "verifier/test_03.py",
+      "timeout_sec": 10
+    },
+    {
+      "number": 4,
+      "id": "request-body",
+      "title": "Parse Content-Length and echo POST /echo bodies",
+      "spec_file": "stages/04.md",
+      "test_file": "verifier/test_04.py",
+      "timeout_sec": 12
+    },
+    {
+      "number": 5,
+      "id": "keep-alive",
+      "title": "Support persistent HTTP/1.1 connections",
+      "spec_file": "stages/05.md",
+      "test_file": "verifier/test_05.py",
+      "timeout_sec": 12
+    },
+    {
+      "number": 6,
+      "id": "concurrency-limits",
+      "title": "Handle concurrent clients, malformed requests, and size limits",
+      "spec_file": "stages/06.md",
+      "test_file": "verifier/test_06.py",
+      "timeout_sec": 15
+    }
+  ]
+}

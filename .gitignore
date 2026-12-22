@@ -1,0 +1,10 @@
+# BuildBox runtime state and per-course generated workspace
+workspace/
+backups/
+.buildbox_state.json
+.buildbox_last_run.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
